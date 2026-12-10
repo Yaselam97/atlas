@@ -1,15 +1,30 @@
-# Atlas — full-stack e-commerce
+<div align="center">
+
+<img src="docs/assets/banner.svg" alt="Atlas — full-stack e-commerce" width="100%"/>
+
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/> <img src="https://img.shields.io/badge/ASP.NET%20Core%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core 10"/> <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge" alt="EF Core"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/> <img src="https://img.shields.io/badge/React%2018-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 18"/> <img src="https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="three.js"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+
+<a href="#demo"><b>Demo</b></a> · <a href="#features"><b>Features</b></a> · <a href="#architecture"><b>Architecture</b></a> · <a href="#run-it-locally"><b>Run it locally</b></a> · <a href="#tech-stack"><b>Tech stack</b></a>
+
+</div>
 
 A complete online store with a customer storefront, order tracking and an admin back office.
-**ASP.NET Core 10 (C#) + PostgreSQL** on the backend, **React + Three.js** on the frontend.
+**ASP.NET Core 10 (C#) + PostgreSQL** on the back end, **React + three.js** on the front end.
 
 Atlas sells beauty, home and fashion products picked in Europe and shipped in scheduled
 "cycles" (a departure every two weeks). The storefront is available in 5 languages
-(French, Italian, English, Spanish, Arabic with right-to-left layout).
+(French, Italian, English, Spanish, and Arabic with a right-to-left layout).
+
+## Demo
 
 <p align="center">
-  <img src="docs/screenshots/hero.png" width="100%" alt="Storefront with animated 3D landscape"/>
+  <img src="docs/assets/demo.gif" width="100%" alt="Atlas demo: 3D storefront, cart, checkout, admin back office"/>
+  <br/><sub>Recorded from the running app: animated 3D storefront → cart → checkout → order saved by the API → admin back office.</sub>
 </p>
+
+<details>
+<summary><b>Screenshots</b></summary>
+<br/>
 
 | Shop | Checkout |
 |---|---|
@@ -20,6 +35,8 @@ Atlas sells beauty, home and fashion products picked in Europe and shipped in sc
 <p align="center">
   <img src="docs/screenshots/admin-products.png" width="100%" alt="Admin product catalogue"/>
 </p>
+
+</details>
 
 ## Features
 
